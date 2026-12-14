@@ -1,4 +1,4 @@
-# Bitwig #VID — export video from Bitwig (sort of)
+# Vic Torr Bitwig Video — export video from Bitwig (sort of)
 
 > *Can you export videos from Bitwig? I can.* 🎬
 > My boss wanted 15 video exports. From a music DAW. Bitwig said no. So I wrote this.
@@ -24,14 +24,14 @@ If the project has several videos, you're asked which one. No project found? It 
 
 ```bash
 brew install ffmpeg
-git clone https://github.com/victorrlive-cmyk/bitwig-vid-export.git
-cd bitwig-vid-export
+git clone https://github.com/victorrlive-cmyk/vic-torr-bitwig-video.git
+cd vic-torr-bitwig-video
 zsh install.sh
 ```
 
-That's it — the watcher starts now and on every login. Log: `~/Library/Logs/bitwig_vid_watch.log`.
+That's it — the watcher starts now and on every login. Log: `~/Library/Logs/vic_torr_bitwig_video.log`.
 
-**Manual mode:** double-click `Audio to Video.command` and pick an exported audio file (`install.sh` makes it clickable; without installing, run `chmod +x *.command *.sh` once).
+**Manual mode:** double-click `Vic Torr Bitwig Video.command` and pick an exported audio file (`install.sh` makes it clickable; without installing, run `chmod +x *.command *.sh` once).
 **VidPlay offset:** if you use an Offset in VidPlay, run with `VIC_AUDIO_OFFSET=<seconds>` (negative allowed).
 **Uninstall:** `zsh uninstall.sh`
 
