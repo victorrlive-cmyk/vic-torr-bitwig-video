@@ -31,7 +31,7 @@ zsh install.sh
 
 That's it — the watcher starts now and on every login. Log: `~/Library/Logs/bitwig_vid_watch.log`.
 
-**Manual mode:** double-click `Audio to Video.command` and pick an exported audio file.
+**Manual mode:** double-click `Audio to Video.command` and pick an exported audio file (`install.sh` makes it clickable; without installing, run `chmod +x *.command *.sh` once).
 **VidPlay offset:** if you use an Offset in VidPlay, run with `VIC_AUDIO_OFFSET=<seconds>` (negative allowed).
 **Uninstall:** `zsh uninstall.sh`
 

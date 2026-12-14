@@ -12,6 +12,7 @@ fi
 mkdir -p "$DEST" "$HOME/Library/LaunchAgents"
 cp "$SRC/vic_video_mux.sh" "$SRC/vic_video_watch.sh" "$DEST/"
 chmod +x "$DEST/"*.sh
+chmod +x "$SRC/Audio to Video.command" "$SRC/"*.sh 2>/dev/null || true
 
 cat > "$PLIST" <<PL
 <?xml version="1.0" encoding="UTF-8"?>
